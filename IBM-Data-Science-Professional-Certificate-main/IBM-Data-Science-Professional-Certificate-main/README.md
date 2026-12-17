@@ -31,14 +31,6 @@ Data science is one of the hottest professions of the decade, and the demand for
 * [05 Python Project for Data Science](https://github.com/shivamtomershiv/IBM-Data-Science-Professional-Certificate/blob/main/05%20Python%20Project%20for%20Data%20Science/README.md)
 * [10 Applied Data Science Capstone](https://github.com/shivamtomershiv/IBM-Data-Science-Professional-Certificate/blob/main/10%20-%20Applied%20Data%20Science%20Capstone/README.md)
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivamtomershiv&show_icons=true&locale=en&layout=compact" alt="shivamtomershiv" /></p>
-
-
-# Certification and Batch
-
-<p align="center"> 
-  <img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~D7AMVCFX9B4W/CERTIFICATE_LANDING_PAGE~D7AMVCFX9B4W.jpeg">
-</p>
 
 
 
